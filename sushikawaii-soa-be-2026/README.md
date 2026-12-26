@@ -266,18 +266,7 @@ docker compose exec restaurant-service php artisan test
 
 ---
 
-## 10. Kỹ thuật nổi bật
-
-- **Database per service**: mỗi service chỉ đọc/ghi database của mình; liên lạc qua HTTP nội bộ có `SERVICE_INTERNAL_TOKEN`.
-- **API Gateway**: một cửa vào duy nhất, xác thực JWT tập trung.
-- **Saga (orchestration)**: `order-service` điều phối thanh toán → trừ kho → tạo vận đơn; bước sau lỗi thì bù trừ (hoàn tiền, hoàn kho).
-- **Pessimistic locking** (`SELECT … FOR UPDATE`) + cập nhật có điều kiện: chống hai khách cùng mua suất cuối.
-- **FEFO**: trừ kho theo lô hết hạn trước; lô đã hết hạn không được tính vào tồn kho khả dụng.
-- **Idempotent webhook**: nhận lại cùng một sự kiện VNPAY/GHN không xử lý trùng.
-
----
-
-## 11. Xử lý sự cố
+## 10. Xử lý sự cố
 
 | Hiện tượng | Cách khắc phục |
 |---|---|
