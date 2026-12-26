@@ -1,7 +1,7 @@
 # Online Food Ordering System
 
-Backend của hệ thống đặt món trực tuyến SushiZen, xây dựng theo **kiến trúc hướng dịch vụ (SOA / microservices)**.
-Mỗi nghiệp vụ là một service Laravel độc lập, có database riêng. Mọi request từ frontend đi qua **API Gateway**.
+Backend của hệ thống đặt món trực tuyến SushiZen, xây dựng theo microservices.
+Mỗi nghiệp vụ là một service độc lập, có database riêng. Mọi request từ frontend đi qua API Gateway.
 
 | Thành phần | Công nghệ |
 |---|---|
@@ -34,7 +34,7 @@ Nginx (:8080) ──► API Gateway ──► kiểm tra JWT (auth-service)
 
 | Service | Chức năng | Database |
 |---|---|---|
-| `api-gateway` | Định tuyến `/api/{prefix}/...`, xác thực token, gắn `X-User-Id`, `X-User-Role` | – |
+| `api-gateway` | Định tuyến `/api/{prefix}/...`, xác thực token, gắn `X-User-Id`, `X-User-Role` | |
 | `auth-service` | Đăng ký, đăng nhập JWT, hồ sơ, quản lý người dùng và vai trò | `auth_db` |
 | `restaurant-service` | Thông tin nhà hàng, danh mục, món ăn, giá, lịch sử giá, ảnh | `restaurant_db` |
 | `order-service` | Giỏ hàng, địa chỉ, mã giảm giá, đơn hàng, điều phối saga | `order_db` |
