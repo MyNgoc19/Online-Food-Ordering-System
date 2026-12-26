@@ -1,4 +1,4 @@
-# SushiZen – Backend (Online Food Ordering System)
+# Online Food Ordering System
 
 Backend của hệ thống đặt món trực tuyến SushiZen, xây dựng theo **kiến trúc hướng dịch vụ (SOA / microservices)**.
 Mỗi nghiệp vụ là một service Laravel độc lập, có database riêng. Mọi request từ frontend đi qua **API Gateway**.
