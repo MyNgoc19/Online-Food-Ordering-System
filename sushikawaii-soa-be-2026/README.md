@@ -291,21 +291,4 @@ docker compose exec restaurant-service php artisan test
 
 ---
 
-## 12. Dừng hệ thống
 
-```bash
-docker compose down        # dừng, giữ dữ liệu
-docker compose down -v     # dừng và xóa toàn bộ dữ liệu database
-```
-
----
-
-## Nhóm thực hiện
-
-| Họ tên | MSSV |
-|---|---|
-| Phan Thụy Mỹ Ngọc | 524H0113 |
-| Hoàng Thái An | 524H0076 |
-| Lê Ngọc Bảo Trân | 524H0036 |
-
-Giảng viên hướng dẫn: **TS. Dương Hữu Phúc** – Môn Kiến trúc hướng dịch vụ.
